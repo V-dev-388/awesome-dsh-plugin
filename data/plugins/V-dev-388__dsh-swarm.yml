@@ -1,0 +1,7 @@
+url: https://github.com/V-dev-388/dsh-swarm
+name: V-dev-388/dsh-swarm
+category: workflow
+icon: https://raw.githubusercontent.com/V-dev-388/dsh-swarm/main/.github/assets/icon-180.png
+description:
+  en: Native swarm plugin for DeepSeek Harness with a shared ordered message board, @mention wake-up, fork inheritance, and a live panel.
+  zh: 为 DeepSeek Harness 提供共享有序消息板、@mention 唤醒、分叉继承与实时协作面板的原生 Swarm 插件。
